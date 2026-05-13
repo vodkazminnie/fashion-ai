@@ -1,0 +1,50 @@
+# =============================================================================
+# Fashion AI (Slim Pickins) — local setup for collaborators
+# =============================================================================
+# This app is React + Vite + Node.js. It is NOT installed with `pip install -r`.
+# Use this file as a checklist; run the commands in a terminal from the folder
+# that contains package.json (this directory: fashion-ai/).
+# =============================================================================
+
+# --- 1) Install on your machine (pick one Node source) -----------------------
+#   Node.js: LTS 20.x or 22.x recommended (https://nodejs.org/)
+#   npm: ships with Node (need npm 9+)
+#   Verify:
+#     node -v
+#     npm -v
+
+# --- 2) Get the project ------------------------------------------------------
+#   Unzip / clone the repo, then open a terminal in:
+#     .../fashion recommendation/fashion-ai
+#   (the folder that has package.json and this requirements.txt)
+
+# --- 3) Install JavaScript dependencies ----------------------------------------
+#   npm install
+
+# --- 4) Environment variables (required for AI recommendations) --------------
+#   Create a file named .env in this same folder (next to package.json).
+#   Do NOT commit real keys to git or share them in chat.
+#
+#   VITE_GEMINI_API_KEY=<your Google Gemini API key>
+#   Optional second key (if the app uses it):
+#   VITE_GEMINI_API_KEY_2=<optional second key>
+#
+#   Keys: https://aistudio.google.com/app/apikey
+
+# --- 5) Run the dev server ---------------------------------------------------
+#   npm run dev
+#   Then open the URL Vite prints (usually http://localhost:5173)
+
+# --- 6) Other useful commands ------------------------------------------------
+#   npm run build    # production build
+#   npm run preview  # serve the production build locally
+#   npm run lint     # ESLint
+
+# =============================================================================
+# Main npm dependencies (for reference; versions come from package-lock.json
+# after you run npm install). Source of truth: package.json
+# =============================================================================
+# runtime: react, react-dom, vite, @google/generative-ai, motion, framer-motion,
+#   tailwind-merge, clsx, class-variance-authority, lucide-react, radix-ui,
+#   @fontsource-variable/geist, shadcn, tw-animate-css
+# dev: typescript, tailwindcss, postcss, autoprefixer, eslint, @vitejs/plugin-react
